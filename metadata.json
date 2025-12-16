@@ -1,0 +1,5 @@
+{
+  "name": "Dukestar Net Movies",
+  "description": "A web-only movie streaming application that allows users to browse, watch, and manage movies. The application features separate interfaces for regular users and administrators, with a dark theme inspired by popular streaming services.",
+  "requestFramePermissions": []
+}
